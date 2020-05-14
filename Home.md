@@ -6,4 +6,4 @@ Open Broadband-User Services Platform-Agent (OB-USP-Agent) is an open source pro
 * [Blackbird](https://github.com/BroadbandForum/obuspa/releases/tag/v2.1.0-master) (Release 2) - released on October 14, 2019
 
 # Participation
-Any company or individual interested in participating in this open source project must sign a Contributor License Agreement (more details [here](https://github.com/BroadbandForum/obuspa/wiki/Contributor-License-Agreement-Details))
+Any company or individual interested in participating in this open source project must sign a Contributor License Agreement (more details [here](https://wiki.broadband-forum.org/pages/viewpage.action?pageId=87557395))
