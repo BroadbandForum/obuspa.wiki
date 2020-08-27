@@ -1,14 +1,14 @@
-High-level Roadmap for the OB-USP-Agent project
+This page shows the high-level Roadmap for the OB-USP-Agent project.  Major releases are generally being scheduled on a 6 month cadence.
 
-## Q3 2020 - Release 3
+## Release 3 (Q3 2020)
 * Add MQTT MTP Support
 
-## Q1 2021 - Release 4
+## Release 4 (Q1 2021)
 * Finish off the ControllerTrust functionality
 * Support for Docker deployments
 
-## Q3 2021 - Release 5
+## Release 5 (Q3 2021)
 * Add WebSocket MTP Support
 
-## Q1 2022 - Release 6
+## Release 6 (Q1 2022)
 * Add Support for End-to-End Security (including TLS Context Support)
