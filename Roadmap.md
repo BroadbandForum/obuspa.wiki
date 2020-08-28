@@ -2,6 +2,7 @@ This page shows the high-level Roadmap for the OB-USP-Agent project.  Major rele
 
 ## Release 3 (Q3 2020)
 * Add MQTT MTP Support
+* Architectural changes to support grouped Gets/Sets
 
 ## Release 4 (Q1 2021)
 * Finish off the ControllerTrust functionality
