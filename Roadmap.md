@@ -5,6 +5,8 @@ This page shows the high-level Roadmap for the OB-USP-Agent project.  Major rele
 * Architectural changes to support grouped Gets/Sets
 
 ## Release 4 (Q1 2021)
+* Timer Events
+* OnBoardRequest functionality
 * Finish off the ControllerTrust functionality
 * Support for Docker deployments
 
