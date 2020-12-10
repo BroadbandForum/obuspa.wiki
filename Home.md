@@ -4,6 +4,7 @@ Open Broadband-User Services Platform-Agent (OB-USP-Agent) is an open source pro
 # Releases
 * [Anhinga](https://github.com/BroadbandForum/obuspa/releases/tag/v1.0.1-master) (Release 1) - released on April 29, 2019
 * [Blackbird](https://github.com/BroadbandForum/obuspa/releases/tag/v2.1.0-master) (Release 2) - released on October 14, 2019
+* [Canary](https://github.com/BroadbandForum/obuspa/releases/tag/v3.0.0-master) (Release 3) - released on September 29, 2020
 
 # Roadmap (Future Releases)
 The OB-USP-Agent project now has a published Roadmap that shows anticipated release dates and when to expect new functionality: [Roadmap](https://github.com/BroadbandForum/obuspa/wiki/Roadmap)
