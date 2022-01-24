@@ -1,13 +1,19 @@
-This page shows the high-level Roadmap for the OB-USP-Agent project.  Major releases are generally being scheduled on a 6 month cadence.
+This page shows the high-level Roadmap for the OB-USP-Agent project. 
 
-## Release 4 (Q1 2021) - COMPLETED
-* Timer Events
-* OnBoardRequest functionality
-* Finish off the ControllerTrust functionality
-* Support for Docker deployments
+## Release 6 (Q2/Q3 2022) - IN PROGRESS
+* E2E Session Security
+** Segmentation & Re-assembly
+** Session Termination / Error Handling
+** USP Record Connect/Disconnect Messages (USP 1.2)
+* USP 1.2 Features / Updates
+** Updates to the Get Message
+** Updates to the GetSupportedDM Message
 
-## Release 5 (Q4 2021) - IN PROGRESS
-* Add WebSocket MTP Support
-
-## Release 6 (Q2 2022)
-* Add Support for End-to-End Security (including TLS Context Support)
+## Backlog Features / Enhancements (6 month cadence)
+* E2E Session Security
+** TLS Session Context
+** MAC Signature
+* MQTT Enhancements / Fixes
+* Other USP 1.2 Features
+** MQTT Bulk Data Collection
+* Controller Trust : Dynamic Roles / Permissions
