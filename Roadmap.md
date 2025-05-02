@@ -9,3 +9,7 @@ This page shows the high-level Roadmap for the OB-USP-Agent project.
 * E2E Session Security
   * TLS Session Context
   * MAC Signature
+* Expand ControllerTrust Permissions to support Search Expressions
+* USP Services
+  * Support assigning permissions on data model registration
+
