@@ -17,7 +17,7 @@ Open Broadband-User Services Platform-Agent (OB-USP-Agent) is an open source pro
 The OB-USP-Agent project now has a published Roadmap that shows anticipated release dates and when to expect new functionality: [Roadmap](https://github.com/BroadbandForum/obuspa/wiki/Roadmap)
 
 # Participation
-Any company or individual interested in participating in this open source project must sign a Contributor License Agreement (more details [here](https://wiki.broadband-forum.org/pages/viewpage.action?pageId=87557395))
+Any company or individual interested in participating in this open source project must sign a Contributor License Agreement (more details [here](https://broadband-forum.atlassian.net/wiki/external/OTJmMjBjNjc1MDA5NDYxYzkxMDlmMWFkOWFiY2Q5MmY))
 
 # Mailing List
 Anyone from the open source community that has questions related to this open source project can send a message to the associated mailing list: obuspa-info@broadband-forum.org
