@@ -12,6 +12,7 @@ Open Broadband-User Services Platform-Agent (OB-USP-Agent) is an open source pro
 * [Heron](https://github.com/BroadbandForum/obuspa/releases/tag/v8.0.0-master) (Release 8) - released on April 8, 2024
 * [Ibis](https://github.com/BroadbandForum/obuspa/releases/tag/v9.0.0-master) (Release 9) - released on September 17, 2024
 * [Jackdaw](https://github.com/BroadbandForum/obuspa/releases/tag/v10.0.0-master) (Release 10) - released on April 7, 2025
+* [Kestrel](https://github.com/BroadbandForum/obuspa/releases/tag/v11.0.0-master) (Release 11) - released on February 23, 2026
 
 # Roadmap (Future Releases)
 The OB-USP-Agent project now has a published Roadmap that shows anticipated release dates and when to expect new functionality: [Roadmap](https://github.com/BroadbandForum/obuspa/wiki/Roadmap)
